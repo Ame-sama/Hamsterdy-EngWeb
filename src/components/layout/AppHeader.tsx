@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { ThemeToggle } from "@/components/layout/ThemeToggle";
 import { NAV_ITEMS, type NavItem } from "@/components/layout/nav-items";
 import {
   AwardIcon,
@@ -51,7 +52,7 @@ export function AppHeader({ userMenu }: { userMenu: React.ReactNode }) {
 
         <Link href="/dashboard" aria-label="HamStudy – Trang chủ" className="flex shrink-0 items-center gap-2">
           <Image src="/logo.png" alt="" width={40} height={40} priority className="h-9 w-9 drop-shadow-2xs" />
-          <Image src="/hamstudy.png" alt="HamStudy" width={132} height={28} priority className="h-6 w-auto sm:h-7" />
+          <Image src="/hamstudy.png" alt="HamStudy" width={132} height={28} priority style={{ width: "auto" }} className="h-6 w-auto sm:h-7" />
         </Link>
 
         <nav aria-label="Điều hướng chính" className="ml-6 hidden items-center gap-1 md:flex">
@@ -75,7 +76,10 @@ export function AppHeader({ userMenu }: { userMenu: React.ReactNode }) {
           })}
         </nav>
 
-        <div className="ml-auto">{userMenu}</div>
+        <div className="ml-auto flex items-center gap-2">
+          <ThemeToggle />
+          {userMenu}
+        </div>
       </div>
 
       {open && (

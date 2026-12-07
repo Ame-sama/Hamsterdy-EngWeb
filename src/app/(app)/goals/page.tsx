@@ -27,8 +27,8 @@ async function Board() {
 export default function GoalsPage() {
   return (
     <main className="mx-auto w-full max-w-6xl px-4 py-8 sm:py-10">
-      <h1 className="text-2xl font-semibold text-gray-900 sm:text-3xl">Mục tiêu học</h1>
-      <p className="mt-1 mb-5 text-sm text-gray-600">
+      <h1 className="font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Mục tiêu học</h1>
+      <p className="mt-1 mb-6 text-sm text-slate-600">
         Đặt lịch mẫu cho cả tuần, rồi sửa riêng từng ngày khi cần. Tiến độ được tính tự động từ hoạt động học của bạn.
       </p>
       <Suspense

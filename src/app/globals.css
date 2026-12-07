@@ -163,3 +163,142 @@
 .admin-dark .text-red-600 {
   color: #fca5a5 !important;
 }
+
+/* ==========================================================================
+   Student Shell Dark Mode (toggled via html.dark)
+   ========================================================================== */
+html.dark .student-shell {
+  background-color: #121316 !important;
+  color: #e2e8f0;
+  color-scheme: dark;
+}
+
+html.dark .student-shell header {
+  background-color: rgba(27, 29, 33, 0.92) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+html.dark .student-shell .bg-white {
+  background-color: #22242a !important;
+}
+
+html.dark .student-shell .bg-gray-50,
+html.dark .student-shell .bg-slate-50 {
+  background-color: #1b1d21 !important;
+}
+
+html.dark .student-shell .bg-gray-100,
+html.dark .student-shell .bg-slate-100 {
+  background-color: #2a2d35 !important;
+}
+
+html.dark .student-shell .bg-gray-200,
+html.dark .student-shell .bg-slate-200 {
+  background-color: #323640 !important;
+}
+
+html.dark .student-shell .text-gray-900,
+html.dark .student-shell .text-slate-900,
+html.dark .student-shell .text-gray-800,
+html.dark .student-shell .text-slate-800 {
+  color: #f8fafc !important;
+}
+
+html.dark .student-shell .text-gray-700,
+html.dark .student-shell .text-slate-700 {
+  color: #cbd5e1 !important;
+}
+
+html.dark .student-shell .text-gray-600,
+html.dark .student-shell .text-slate-600,
+html.dark .student-shell .text-gray-500,
+html.dark .student-shell .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+html.dark .student-shell .ring-gray-200,
+html.dark .student-shell .ring-slate-200,
+html.dark .student-shell .ring-slate-200\/90,
+html.dark .student-shell .ring-slate-900\/8,
+html.dark .student-shell .ring-gray-300,
+html.dark .student-shell .ring-slate-300 {
+  --tw-ring-color: rgba(255, 255, 255, 0.09) !important;
+}
+
+html.dark .student-shell .border-gray-200,
+html.dark .student-shell .border-slate-200,
+html.dark .student-shell .border-gray-300,
+html.dark .student-shell .border-slate-300,
+html.dark .student-shell .divide-gray-100 > :not(:last-child),
+html.dark .student-shell .divide-slate-100 > :not(:last-child),
+html.dark .student-shell .divide-gray-200 > :not(:last-child) {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+html.dark .student-shell input:not([type="checkbox"]):not([type="radio"]),
+html.dark .student-shell select,
+html.dark .student-shell textarea {
+  background-color: #2a2d35 !important;
+  color: #f8fafc !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+html.dark .student-shell .hover\:bg-gray-50:hover,
+html.dark .student-shell .hover\:bg-slate-50:hover,
+html.dark .student-shell .hover\:bg-slate-100:hover,
+html.dark .student-shell .hover\:bg-gray-100:hover {
+  background-color: #2a2d35 !important;
+}
+
+html.dark .student-shell .bg-sky-50,
+html.dark .student-shell .bg-blue-50 {
+  background-color: rgba(56, 189, 248, 0.14) !important;
+}
+html.dark .student-shell .text-sky-700,
+html.dark .student-shell .text-sky-600,
+html.dark .student-shell .text-blue-700,
+html.dark .student-shell .text-blue-600 {
+  color: #7dd3fc !important;
+}
+
+html.dark .student-shell .bg-orange-50 {
+  background-color: rgba(249, 115, 22, 0.14) !important;
+}
+html.dark .student-shell .text-orange-700,
+html.dark .student-shell .text-orange-600 {
+  color: #fdba74 !important;
+}
+
+html.dark .student-shell .bg-emerald-50,
+html.dark .student-shell .bg-green-50 {
+  background-color: rgba(16, 185, 129, 0.14) !important;
+}
+html.dark .student-shell .text-emerald-700,
+html.dark .student-shell .text-emerald-600,
+html.dark .student-shell .text-emerald-800 {
+  color: #6ee7b7 !important;
+}
+
+html.dark .student-shell .bg-indigo-50 {
+  background-color: rgba(99, 102, 241, 0.16) !important;
+}
+html.dark .student-shell .text-indigo-700,
+html.dark .student-shell .text-indigo-600 {
+  color: #a5b4fc !important;
+}
+
+html.dark .student-shell .bg-amber-50 {
+  background-color: rgba(245, 158, 11, 0.14) !important;
+}
+html.dark .student-shell .text-amber-700,
+html.dark .student-shell .text-amber-600 {
+  color: #fcd34d !important;
+}
+
+/* Recharts dark mode contrast inside student shell */
+html.dark .student-shell .recharts-cartesian-grid-horizontal line {
+  stroke: rgba(255, 255, 255, 0.08) !important;
+}
+html.dark .student-shell .recharts-text {
+  fill: #94a3b8 !important;
+}

@@ -63,7 +63,7 @@ export function LandingPage() {
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4">
           <Link href="/" aria-label="HamStudy" className="flex shrink-0 items-center gap-2.5">
             <Image src="/logo.png" alt="" width={40} height={40} priority className="h-9 w-9" />
-            <Image src="/hamstudy.png" alt="HamStudy" width={132} height={28} priority className="hidden h-6 w-auto min-[400px]:block sm:h-7" />
+            <Image src="/hamstudy.png" alt="HamStudy" width={132} height={28} priority style={{ width: "auto" }} className="hidden h-6 w-auto min-[400px]:block sm:h-7" />
           </Link>
           <nav className="flex shrink-0 items-center gap-2">
             <Link
