@@ -1,0 +1,31 @@
+1
+00:00:00,500 --> 00:00:03,200
+Good morning! Let me show you my daily routine.
+
+2
+00:00:03,400 --> 00:00:06,800
+I usually wake up at six o'clock.
+
+3
+00:00:07,000 --> 00:00:10,500
+First, I drink a glass of water and open the window.
+
+4
+00:00:10,700 --> 00:00:14,200
+Then I do some light exercise for fifteen minutes.
+
+5
+00:00:14,400 --> 00:00:17,900
+After that, I take a shower and get dressed.
+
+6
+00:00:18,100 --> 00:00:21,600
+For breakfast, I often have bread, eggs and coffee.
+
+7
+00:00:21,800 --> 00:00:25,300
+I leave home at seven thirty and take the bus to work.
+
+8
+00:00:25,500 --> 00:00:28,500
+A good morning makes the whole day better.

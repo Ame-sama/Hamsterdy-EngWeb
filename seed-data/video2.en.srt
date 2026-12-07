@@ -1,0 +1,31 @@
+1
+00:00:00,300 --> 00:00:02,800
+Hi, what can I get for you today?
+
+2
+00:00:03,000 --> 00:00:06,200
+I'd like a large iced latte, please.
+
+3
+00:00:06,400 --> 00:00:09,000
+Sure. Would you like anything to eat?
+
+4
+00:00:09,200 --> 00:00:12,600
+Yes, can I have a blueberry muffin too?
+
+5
+00:00:12,800 --> 00:00:15,500
+Of course. Is that for here or to go?
+
+6
+00:00:15,700 --> 00:00:18,000
+To go, please.
+
+7
+00:00:18,200 --> 00:00:21,400
+That's six dollars and fifty cents.
+
+8
+00:00:21,600 --> 00:00:24,800
+Here you are. Thank you, have a nice day!

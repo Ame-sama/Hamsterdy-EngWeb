@@ -1,0 +1,31 @@
+1
+00:00:00,500 --> 00:00:03,200
+Chào buổi sáng! Để mình cho bạn xem thói quen hằng ngày của mình.
+
+2
+00:00:03,400 --> 00:00:06,800
+Mình thường thức dậy lúc sáu giờ.
+
+3
+00:00:07,000 --> 00:00:10,500
+Đầu tiên, mình uống một cốc nước và mở cửa sổ.
+
+4
+00:00:10,700 --> 00:00:14,200
+Sau đó mình tập thể dục nhẹ trong mười lăm phút.
+
+5
+00:00:14,400 --> 00:00:17,900
+Tiếp theo, mình tắm và thay quần áo.
+
+6
+00:00:18,100 --> 00:00:21,600
+Bữa sáng, mình thường ăn bánh mì, trứng và uống cà phê.
+
+7
+00:00:21,800 --> 00:00:25,300
+Mình rời nhà lúc bảy giờ rưỡi và đi xe buýt đến chỗ làm.
+
+8
+00:00:25,500 --> 00:00:28,500
+Một buổi sáng tốt đẹp khiến cả ngày tốt hơn.

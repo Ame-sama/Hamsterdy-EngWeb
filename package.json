@@ -1,0 +1,49 @@
+{
+  "name": "engweb",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "db:check": "tsx scripts/db-check.ts",
+    "seed": "tsx scripts/seed.ts",
+    "seed:content": "tsx scripts/seed-content.ts",
+    "import:dict": "tsx scripts/import-dictionary.ts",
+    "regen:words": "tsx scripts/regen-words.ts",
+    "test": "vitest run",
+    "migrate:structure": "tsx scripts/migrate-structure.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1152.0",
+    "@aws-sdk/s3-request-presigner": "^3.1152.0",
+    "bcryptjs": "^3.0.3",
+    "exceljs": "^4.4.0",
+    "jose": "^6.2.12",
+    "mongoose": "^9.11.2",
+    "next": "16.4.6",
+    "nodemailer": "^7.0.13",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-markdown": "^10.1.0",
+    "recharts": "^3.10.1",
+    "ts-fsrs": "^5.4.2",
+    "wink-lemmatizer": "^3.0.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "^4",
+    "@types/node": "^24.19.2",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "dotenv": "^18.0.8",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "vitest": "^5.0.5"
+  }
+}
