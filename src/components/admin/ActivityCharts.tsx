@@ -4,8 +4,7 @@ import { useState } from "react";
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import type { ActivityPoint, Period } from "@/lib/admin-stats";
 
-// Categorical slot 1 of the validated reference palette (light surface).
-const FILL = "#2a78d6";
+const FILL = "#38bdf8";
 
 const PERIODS: { value: Period; label: string }[] = [
   { value: "day", label: "Ngày" },
@@ -35,22 +34,24 @@ export function ActivityCharts({ series }: { series: Record<Period, ActivityPoin
   const data = series[period];
 
   return (
-    <section className="rounded-2xl bg-white p-5 ring-1 ring-gray-200">
-      <div className="flex flex-wrap items-center justify-between gap-2">
+    <section className="rounded-2xl border border-white/[0.08] bg-[#22242A] p-5 sm:p-6">
+      <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 className="font-semibold text-gray-900">Hoạt động học tập</h2>
-          <p className="text-sm text-gray-500">
-            {period === "day" ? "30 ngày" : period === "week" ? "12 tuần" : "12 tháng"} gần nhất
+          <h2 className="font-display text-base font-bold text-white">Hoạt động học tập</h2>
+          <p className="mt-0.5 text-xs text-slate-400">
+            Thống kê {period === "day" ? "30 ngày" : period === "week" ? "12 tuần" : "12 tháng"} gần nhất
           </p>
         </div>
-        <div role="group" aria-label="Gộp theo" className="flex overflow-hidden rounded-lg ring-1 ring-gray-300">
+        <div role="group" aria-label="Gộp theo" className="inline-flex rounded-xl bg-[#1B1D21] p-1 ring-1 ring-white/[0.08]">
           {PERIODS.map((p) => (
             <button
               key={p.value}
               type="button"
               onClick={() => setPeriod(p.value)}
               aria-pressed={period === p.value}
-              className={`px-3 py-1.5 text-sm ${period === p.value ? "bg-gray-900 text-white" : "bg-white text-gray-700 hover:bg-gray-50"}`}
+              className={`ease-pro min-h-[34px] rounded-lg px-3.5 py-1.5 text-xs font-semibold transition duration-150 ${
+                period === p.value ? "bg-sky-500 text-white shadow-xs" : "text-slate-400 hover:text-white"
+              }`}
             >
               {p.label}
             </button>
@@ -58,33 +59,43 @@ export function ActivityCharts({ series }: { series: Record<Period, ActivityPoin
         </div>
       </div>
 
-      <div className="mt-4 grid gap-6 lg:grid-cols-3">
+      <div className="mt-6 grid gap-6 lg:grid-cols-3">
         {METRICS.map((m) => {
           const total = data.reduce((s, d) => s + d[m.key], 0);
           return (
-            <div key={m.key}>
-              <h3 className="text-sm font-medium text-gray-900">{m.title}</h3>
-              <p className="text-xs text-gray-500">
-                Tổng: {total.toLocaleString("vi-VN")} {m.unit}
-              </p>
-              <div className="mt-2 h-48">
+            <div key={m.key} className="rounded-xl border border-white/[0.06] bg-[#1B1D21]/60 p-4">
+              <div className="flex items-baseline justify-between gap-2">
+                <h3 className="text-sm font-semibold text-slate-200">{m.title}</h3>
+                <p className="font-mono text-xs text-sky-400">
+                  {total.toLocaleString("vi-VN")} {m.unit}
+                </p>
+              </div>
+              <div className="mt-3 h-48">
                 <ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 300, height: 192 }}>
-                  <BarChart data={data} margin={{ top: 8, right: 4, bottom: 0, left: -20 }} barCategoryGap="20%">
-                    <CartesianGrid vertical={false} stroke="#ecebe8" />
+                  <BarChart data={data} margin={{ top: 8, right: 4, bottom: 0, left: -20 }} barCategoryGap="22%">
+                    <CartesianGrid vertical={false} stroke="rgba(255,255,255,0.07)" />
                     <XAxis
                       dataKey="key"
                       tickFormatter={(k: string) => label(k, period)}
-                      tick={{ fontSize: 11, fill: "#52514e" }}
+                      tick={{ fontSize: 11, fill: "#94a3b8" }}
                       tickLine={false}
-                      axisLine={{ stroke: "#d6d5d0" }}
+                      axisLine={{ stroke: "rgba(255,255,255,0.12)" }}
                       interval={period === "day" ? 6 : 2}
                     />
-                    <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: "#52514e" }} tickLine={false} axisLine={false} />
+                    <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: "#94a3b8" }} tickLine={false} axisLine={false} />
                     <Tooltip
-                      cursor={{ fill: "rgba(0,0,0,0.04)" }}
+                      cursor={{ fill: "rgba(255,255,255,0.05)" }}
                       labelFormatter={(k) => tooltipTitle(String(k), period)}
                       formatter={(v) => [`${Number(v).toLocaleString("vi-VN")} ${m.unit}`, m.title]}
-                      contentStyle={{ fontSize: 12, borderRadius: 8 }}
+                      contentStyle={{
+                        backgroundColor: "#2A2D35",
+                        border: "1px solid rgba(255,255,255,0.12)",
+                        borderRadius: 10,
+                        fontSize: 12,
+                        color: "#f8fafc",
+                      }}
+                      itemStyle={{ color: "#38bdf8" }}
+                      labelStyle={{ color: "#cbd5e1", marginBottom: 4 }}
                     />
                     <Bar dataKey={m.key} fill={FILL} radius={[4, 4, 0, 0]} isAnimationActive={false} />
                   </BarChart>

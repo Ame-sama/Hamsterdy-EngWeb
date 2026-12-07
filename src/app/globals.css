@@ -40,3 +40,126 @@
 .ease-pro {
   transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
 }
+
+/* ==========================================================================
+   Admin Dark Command Center (4-Layer Surface Hierarchy)
+   Layer 1 Canvas: #121316 | Layer 2 Secondary: #1B1D21
+   Layer 3 Surface: #22242A | Layer 4 Elevated: #2A2D35
+   ========================================================================== */
+.admin-dark {
+  background-color: #121316;
+  color: #e2e8f0;
+  color-scheme: dark;
+}
+
+.admin-dark .bg-white {
+  background-color: #22242a !important;
+}
+
+.admin-dark .bg-gray-50,
+.admin-dark .bg-slate-50 {
+  background-color: #1b1d21 !important;
+}
+
+.admin-dark .bg-gray-100,
+.admin-dark .bg-slate-100 {
+  background-color: #2a2d35 !important;
+}
+
+.admin-dark .bg-gray-200,
+.admin-dark .bg-slate-200 {
+  background-color: #323640 !important;
+}
+
+.admin-dark .text-gray-900,
+.admin-dark .text-slate-900,
+.admin-dark .text-gray-800,
+.admin-dark .text-slate-800 {
+  color: #f8fafc !important;
+}
+
+.admin-dark .text-gray-700,
+.admin-dark .text-slate-700 {
+  color: #cbd5e1 !important;
+}
+
+.admin-dark .text-gray-600,
+.admin-dark .text-slate-600,
+.admin-dark .text-gray-500,
+.admin-dark .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+.admin-dark .ring-gray-200,
+.admin-dark .ring-slate-200,
+.admin-dark .ring-gray-300,
+.admin-dark .ring-slate-300 {
+  --tw-ring-color: rgba(255, 255, 255, 0.09) !important;
+}
+
+.admin-dark .border-gray-200,
+.admin-dark .border-slate-200,
+.admin-dark .border-gray-300,
+.admin-dark .border-slate-300,
+.admin-dark .divide-gray-200 > :not(:last-child),
+.admin-dark .divide-slate-200 > :not(:last-child),
+.admin-dark .divide-gray-100 > :not(:last-child) {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.admin-dark input:not([type="checkbox"]):not([type="radio"]),
+.admin-dark select,
+.admin-dark textarea {
+  background-color: #2a2d35 !important;
+  color: #f8fafc !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.admin-dark input::placeholder,
+.admin-dark textarea::placeholder {
+  color: #64748b !important;
+}
+
+.admin-dark .hover\:bg-gray-50:hover,
+.admin-dark .hover\:bg-slate-50:hover,
+.admin-dark .hover\:bg-gray-100:hover {
+  background-color: #2a2d35 !important;
+}
+
+/* Semantic badges on dark surface */
+.admin-dark .bg-blue-50,
+.admin-dark .bg-sky-50 {
+  background-color: rgba(56, 189, 248, 0.14) !important;
+}
+.admin-dark .text-blue-700,
+.admin-dark .text-blue-600,
+.admin-dark .text-sky-700 {
+  color: #7dd3fc !important;
+}
+
+.admin-dark .bg-green-50,
+.admin-dark .bg-emerald-50 {
+  background-color: rgba(16, 185, 129, 0.14) !important;
+}
+.admin-dark .text-green-700,
+.admin-dark .text-emerald-700,
+.admin-dark .text-emerald-800 {
+  color: #6ee7b7 !important;
+}
+
+.admin-dark .bg-amber-50,
+.admin-dark .bg-yellow-50 {
+  background-color: rgba(245, 158, 11, 0.14) !important;
+}
+.admin-dark .text-amber-700,
+.admin-dark .text-amber-800 {
+  color: #fcd34d !important;
+}
+
+.admin-dark .bg-red-50 {
+  background-color: rgba(239, 68, 68, 0.14) !important;
+}
+.admin-dark .text-red-700,
+.admin-dark .text-red-600 {
+  color: #fca5a5 !important;
+}

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { DownloadIcon, SpinnerIcon } from "@/components/ui/Icons";
 import { useToast } from "@/components/ui/Toast";
 
 export function ExportReportButton() {
@@ -34,9 +35,10 @@ export function ExportReportButton() {
       type="button"
       onClick={download}
       disabled={busy}
-      className="rounded-lg bg-green-600 px-4 py-2 text-sm font-medium text-white hover:bg-green-700 disabled:opacity-50"
+      className="ease-pro inline-flex min-h-[42px] items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white shadow-xs transition duration-150 hover:bg-emerald-500 disabled:cursor-not-allowed disabled:opacity-50"
     >
-      {busy ? "Đang tạo báo cáo..." : "Xuất báo cáo Excel"}
+      {busy ? <SpinnerIcon size={16} /> : <DownloadIcon size={16} />}
+      <span>{busy ? "Đang tạo báo cáo..." : "Xuất báo cáo Excel"}</span>
     </button>
   );
 }
